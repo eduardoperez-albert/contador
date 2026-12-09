@@ -1,0 +1,62 @@
+@font-face {
+    font-family: "Chilanka";
+    src: url(../font/Chilanka-Regular.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Chilanka", Arial, sans-serif;
+    background-color: #f60404;
+}
+
+header, footer {
+    background-color: #000000;
+    text-align: center;
+    color: #ffffff;
+    padding: 15px 0;
+}
+
+footer {
+    margin-top: 190px;
+    height: 60px;
+}
+
+#contenedor-contador {
+    width: 450px;
+    margin: 60px auto;
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+}
+
+#numero {
+    font-size: 6rem;
+    margin-bottom: 30px;
+    color: #df4f42; /* Color inicial */
+}
+
+#botones {
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 1rem;
+    font-family: "Chilanka", cursive, sans-serif;
+    cursor: pointer;
+    background-color: #e0e0e0;
+    border: 1px solid #999;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #d0d0d0;
+}
